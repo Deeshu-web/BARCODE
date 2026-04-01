@@ -1,0 +1,7 @@
+{
+  "name": "Barcode Scanner Pro",
+  "description": "A professional barcode scanning app with lane and vehicle tracking, duplicate prevention, and Excel export capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
